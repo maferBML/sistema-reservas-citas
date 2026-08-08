@@ -1,10 +1,16 @@
 
+import Servivios from './components/Servicios'
+import Iniciosesion from './components/Iniciosesion'
+import Registrar from './components/Registrar'
+
 function App() {
  
   return (
-    <>
-      <h1 className="text-3xl font-bold text-blue-600">Succione a succion</h1>
-    </>
+    <div>
+      {/* <Registrar /> */}
+      {/* <Iniciosesion /> */}
+      {<Servivios />}
+    </div>
   )
 }
 
