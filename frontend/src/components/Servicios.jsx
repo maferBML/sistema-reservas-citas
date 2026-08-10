@@ -19,25 +19,27 @@ function Servicios()
     ]
 
     return (
-        <div className = "flex gap-4 center justify-center p-50">
-
-            <h2 className = "text-2x1 font-bold mb-4 text-blue-600 text-center">
+        <div>
+            <h1 className = "text-4xl font-bold mb-52 text-blue-600 text-center mt-10">
                 Servicios Disponibles
-            </h2>
+            </h1>
             
-            {
-            servicios.map((servicio) => (
-                <div className="flex w-60 w-72" key={servicio.nombre}>
-                    <div className="bg-gray-100 p-4 rounded mb-4">
-                        <h2 className="text-blue-600 text-center">{servicio.nombre}</h2> 
-                        <p>Precio: {servicio.precio}</p> 
-                        <p>Duración: {servicio.duracion}</p>
-                        <p>Descripción: {servicio.descripcion}</p>
-                        <button className=" block mx-auto bg-blue-600 hover:bg-blue-700 text-white py-3 px-1 rounded mt-2">Reservar</button>
+            
+            <div className="flex flex-wrap justify-center gap-4">
+                
+                {servicios.map((servicio) => (
+                    <div className="flex w-60 w-72" key={servicio.nombre}>
+                        <div className="bg-gray-100 p-4 rounded mb-4">
+                            <h2 className="text-blue-600 text-center">{servicio.nombre}</h2> 
+                            <p>Precio: {servicio.precio}</p> 
+                            <p>Duración: {servicio.duracion}</p>
+                            <p>Descripción: {servicio.descripcion}</p>
+                            <button className=" block mx-auto bg-blue-600 hover:bg-blue-700 text-white py-3 px-1 rounded mt-2">Reservar</button>
+                        </div>
                     </div>
-                </div>
-            ))
-        }
+                ))
+            }
+            </div>
         </div>
     )
 
