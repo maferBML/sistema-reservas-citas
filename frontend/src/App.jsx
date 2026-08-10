@@ -1,15 +1,11 @@
 
-import Servivios from './components/Servicios'
-import Iniciosesion from './components/Iniciosesion'
-import Registrar from './components/Registrar'
-
+import Home from "./components/Home"
+import Reservas from "./components/Reservas"
 function App() {
  
   return (
     <div>
-      {/* <Registrar /> */}
-      {/* <Iniciosesion /> */}
-      {<Servivios />}
+      <Home/>
     </div>
   )
 }
